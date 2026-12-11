@@ -8,7 +8,7 @@
 > Zero accounts. Zero cloud uploads. Zero subscriptions. 100% client-side privacy.  
 > A lightweight, zero-backend web utility engineered for professionals who need to apply signatures, company stamps, and dates to contracts, NDAs, and agreements without exfiltrating sensitive corporate files to third-party clouds.
 
-[![Live Web Tool](https://img.shields.io/badge/Live_Tool-emaf205.com%2Fideas%2Fsimple--pdf--sign-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://emaf205.com/ideas/simple-pdf-sign/)
+[![Live Web Tool](https://img.shields.io/badge/Live_Tool-emanuelebdc.com%2Fprojects%2Fsimple--pdf--sign-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://emanuelebdc.com/projects/simple-pdf-sign/app/)
 [![YouTube Demo](https://img.shields.io/badge/YouTube-Video_Walkthrough-red?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/_kEl7B9Udy4)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-emanuelebdc%2FSimple--PDF--Sign-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emanuelebdc/Simple-PDF-Sign)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25_Client--Side-10b981?style=for-the-badge)](https://github.com/emanuelebdc/Simple-PDF-Sign)
