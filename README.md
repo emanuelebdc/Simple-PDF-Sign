@@ -52,65 +52,24 @@ Watch the complete 15-second signing workflow demonstrated live:
 
 ---
 
-## ✦ How It Works in 4 Steps
+## ✦ Come si usa
 
-1. **Drop your PDF**: Drag any single-page or multi-page PDF agreement directly into the browser viewport.
-2. **Add Signature or Stamp**: Upload a transparent PNG/JPEG signature, digital corporate seal, or custom graphic badge.
-3. **Position & Scale Interactively**: Drag the stamp freely across any page, adjust opacity, rotate, or scale to match signature lines with sub-millimeter precision.
-4. **Instant Client-Side Export**: Download the newly flattened, production-ready PDF file immediately.
+1. Apri un PDF oppure scegli **Prova con un PDF demo**.
+2. Scegli **Firma** per disegnarla con mouse, dito o penna, importare un’immagine o riutilizzare una firma salvata nel browser.
+3. Posiziona e ridimensiona la firma sulla pagina. Usa **Testo** per aggiungere una data o una nota.
+4. Scegli **Scarica PDF** per esportare una nuova copia. L’app aggiunge una firma visiva.
 
----
+## ✦ Download e avvio locale
 
-## ✦ Scheda Tecnica // Technical Specifications
+Scarica [simple-pdf-sign.zip](https://github.com/emanuelebdc/Simple-PDF-Sign/raw/refs/heads/main/simple-pdf-sign.zip), estrailo e avvia un server locale dalla cartella estratta. Anche la copia clonata della repo funziona con lo stesso comando, eseguito dalla sua radice.
 
-| Parametro | Specifica Tecnica |
-|:---|:---|
-| **Piattaforma di Esecuzione** | 100% Client-Side Web Application (Standalone & Hosted) |
-| **Tecnologie Core** | HTML5 Canvas 2D, Modern CSS3 Flex/Grid, ES6+ JavaScript |
-| **Elaborazione PDF** | Rendering e flattening vettoriale completamente in-memory |
-| **Privacy e Sicurezza Dati** | **0 Byte Exfiltration**: zero upload su server remoti, zero cookie, zero telemetria |
-| **Supporto Documentale** | Contratti multi-pagina con cassetto di navigazione pagine fluido |
-| **Formati Firma Supportati** | PNG con canale alpha trasparente, JPEG, WebP |
-| **Funzionalità Manipolazione** | Spostamento libero, ridimensionamento proporzionale, rotazione, opacità variabile |
-| **Compatibilità Browser** | Chrome, Safari, Edge, Firefox, Arc, Brave (Desktop e Tablet) |
-| **Impronta Software** | Pacchetto compresso ultraleggero (~30 KB), zero dipendenze npm |
-
----
-
-## ✦ Struttura del Progetto
-
-```text
-Simple-PDF-Sign/
-├── index.html               # Interfaccia grafica, viewport PDF e controlli di timbratura
-├── styles.css               # Design system Swiss, contrasto elevato e drawer laterale
-├── app.js                   # Motore di rendering PDF, gestione eventi touch/mouse e export
-├── assets/                  # Grafica editoriale, social cover e screenshot
-│   ├── social-preview.jpg   # Banner 16:9 hero ufficiale
-│   └── screenshot.jpg       # Screenshot reale dell'interfaccia di timbratura
-├── simple-pdf-sign-v1.zip   # Archivio standalone pronto all'uso offline
-├── LICENSE                  # Licenza open-source MIT
-└── README.md                # Documentazione ufficiale e manifesto
+```bash
+python3 -m http.server 8766 --bind 127.0.0.1
 ```
 
----
+Apri [http://127.0.0.1:8766/](http://127.0.0.1:8766/). PDF.js e pdf-lib sono inclusi in `vendor/`. La versione online è installabile come app e può funzionare offline dopo il primo caricamento. I PDF restano sul dispositivo.
 
-## ✦ Quickstart & Offline Execution
-
-### Opzione 1: Utilizzo Standalone Locale (Offline)
-1. Clona la repository o scarica l'archivio ZIP:
-   ```bash
-   git clone https://github.com/emanuelebdc/Simple-PDF-Sign.git
-   cd Simple-PDF-Sign
-   ```
-2. Estrai l'archivio `simple-pdf-sign-v1.zip`:
-   ```bash
-   unzip simple-pdf-sign-v1.zip -d app
-   ```
-3. Apri `app/index.html` con un doppio clic in qualsiasi browser. Non è necessario alcun server web.
-
-### Opzione 2: Web App Ufficiale Online
-Accedi in qualsiasi momento alla versione live hosted:  
-👉 **[https://emaf205.com/ideas/simple-pdf-sign/](https://emaf205.com/ideas/simple-pdf-sign/)**
+Questa versione deriva da [NAKED. Personal Tools](https://github.com/emaf205/naked-personal-tools/tree/8eba44b/site/tools/simple-pdf-sign). Lo ZIP v1, lo screenshot e il video documentano la prima versione. Per le licenze delle librerie consulta [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ---
 
